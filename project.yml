@@ -1,0 +1,105 @@
+name: Reword
+options:
+  deploymentTarget:
+    macOS: "14.0"
+    iOS: "17.0"
+settings:
+  base:
+    SWIFT_VERSION: "5.0"
+targets:
+  Reword:
+    type: application
+    platform: macOS
+    sources:
+      - path: Reword
+        excludes: [Info.plist]
+      - path: ChromeExtension
+        type: folder
+        buildPhase: resources
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: app.reword.mac
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        INFOPLIST_FILE: Reword/Info.plist
+        GENERATE_INFOPLIST_FILE: NO
+        ENABLE_HARDENED_RUNTIME: YES
+        CODE_SIGN_IDENTITY: "Apple Development"
+        CODE_SIGN_STYLE: Manual
+        DEVELOPMENT_TEAM: A3XSATPZS9
+        MARKETING_VERSION: "1.0.0"
+        CURRENT_PROJECT_VERSION: "1"
+  RewordTests:
+    type: bundle.unit-test
+    platform: macOS
+    sources: [Tests]
+    dependencies:
+      - target: Reword
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: app.reword.mac.tests
+        GENERATE_INFOPLIST_FILE: YES
+        CODE_SIGN_IDENTITY: "Apple Development"
+        CODE_SIGN_STYLE: Manual
+        DEVELOPMENT_TEAM: A3XSATPZS9
+  RewordiOS:
+    type: application
+    platform: iOS
+    sources:
+      - path: RewordiOS
+        excludes: [Info.plist, RewordiOS.entitlements]
+      - path: Reword/AppIcon.icon
+      - path: Reword/Assets.xcassets
+      - path: Reword/Writing.swift
+      - path: Reword/Engines.swift
+    dependencies:
+      - target: RewordKeyboard
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: app.reword.ios
+        PRODUCT_NAME: Reword
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        INFOPLIST_FILE: RewordiOS/Info.plist
+        GENERATE_INFOPLIST_FILE: NO
+        CODE_SIGN_ENTITLEMENTS: RewordiOS/RewordiOS.entitlements
+        CODE_SIGN_IDENTITY: "Apple Development"
+        CODE_SIGN_STYLE: Manual
+        DEVELOPMENT_TEAM: A3XSATPZS9
+        MARKETING_VERSION: "1.0.0"
+        CURRENT_PROJECT_VERSION: "1"
+        TARGETED_DEVICE_FAMILY: "1,2"
+  RewordKeyboard:
+    type: app-extension
+    platform: iOS
+    sources:
+      - path: RewordKeyboard
+        excludes: [Info.plist, RewordKeyboard.entitlements]
+      - path: Reword/Assets.xcassets
+      - path: Reword/Writing.swift
+      - path: Reword/Engines.swift
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: app.reword.ios.keyboard
+        PRODUCT_NAME: RewordKeyboard
+        INFOPLIST_FILE: RewordKeyboard/Info.plist
+        GENERATE_INFOPLIST_FILE: NO
+        CODE_SIGN_ENTITLEMENTS: RewordKeyboard/RewordKeyboard.entitlements
+        CODE_SIGN_IDENTITY: "Apple Development"
+        CODE_SIGN_STYLE: Manual
+        DEVELOPMENT_TEAM: A3XSATPZS9
+        MARKETING_VERSION: "1.0.0"
+        CURRENT_PROJECT_VERSION: "1"
+        TARGETED_DEVICE_FAMILY: "1,2"
+schemes:
+  Reword:
+    build:
+      targets:
+        Reword: all
+    test:
+      targets: [RewordTests]
+      environmentVariables:
+        REWORD_UNIT_TEST: "1"
+  RewordiOS:
+    build:
+      targets:
+        RewordiOS: all
+        RewordKeyboard: all

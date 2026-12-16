@@ -1,0 +1,30 @@
+{
+  "manifest_version": 3,
+  "name": "Reword",
+  "version": "1.0.5",
+  "description": "Open Reword for the text you select in Chrome.",
+  "key": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAvve4Ir2h8K7ingsmtS0ykGUMnuJ4kXYgozcvRoYWa+wnwm+JV7IRycnJNDGekrKcP70fU/asC64MnJWoxVUxFGwrjbrsv9jE54kL9xxAWslZD+OJ3x7443HVUosgQyOsCH3IcBpf7/0Z1sSuSgMEeh4u1ifhdBtvsxjODgrdEO9ClWt1LFc7NBn+tNUjCguhtV//zK6NAc7mQrxaraHW3cZKvVoxV47M9AEE+iZMZ5KcAyqFUIRRa6KwAfJ+2Yih4jAF1TPU9RpBDVB5kzM0NQQJwbsrCzPsGu5YlPnPRDSU+51XrzrhhlkfZAl0FEGiaWLxFzVIyp10lq6b5T6+0QIDAQAB",
+  "permissions": [
+    "activeTab",
+    "contextMenus",
+    "nativeMessaging",
+    "scripting"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "icons": {
+    "16": "icons/reword-16.png",
+    "32": "icons/reword-32.png",
+    "48": "icons/reword-48.png",
+    "128": "icons/reword-128.png"
+  },
+  "commands": {
+    "reword-selection": {
+      "suggested_key": {
+        "mac": "Alt+Shift+W"
+      },
+      "description": "Open Reword for the selected text"
+    }
+  }
+}

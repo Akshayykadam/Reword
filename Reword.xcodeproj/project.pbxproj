@@ -1,0 +1,729 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		09675C71EFBEE458875B4A47 /* Updater.swift in Sources */ = {isa = PBXBuildFile; fileRef = FB39B56C53726B1A6724CDA7 /* Updater.swift */; };
+		0BC43EFFCDA14C442865469F /* Writing.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A28CF325F4F24032FB964BA /* Writing.swift */; };
+		25A75CD52C431ABBC222973A /* AppIcon.icon in Resources */ = {isa = PBXBuildFile; fileRef = 9C0C650A9DC28EDF8F012771 /* AppIcon.icon */; };
+		361204271C4EA43A4CC5E2B2 /* Writing.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A28CF325F4F24032FB964BA /* Writing.swift */; };
+		3912F8192B354BD3EE97352B /* Shortcuts.swift in Sources */ = {isa = PBXBuildFile; fileRef = 341AE2A6E448884578441641 /* Shortcuts.swift */; };
+		495329A2D23925C8424D8B0D /* HotKey.swift in Sources */ = {isa = PBXBuildFile; fileRef = D4A64166F87FA19DA7FBD23E /* HotKey.swift */; };
+		591B652D0EFCE0F4C311E96D /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 0B0B932F6603D64A47296A07 /* Assets.xcassets */; };
+		718918047775BD6D0BD09695 /* RewordiOSApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = C347B76CF48D9EF1961BFC35 /* RewordiOSApp.swift */; };
+		7CFD86434E1F63231BCD6BE2 /* KeyboardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 587F91CE5D2214FE8052B2CC /* KeyboardView.swift */; };
+		85F156F0C7CA1A1A2E851B65 /* RewordTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 06CBB20E3D1A02EEC86884CD /* RewordTests.swift */; };
+		90D5C9C635B4A85A66C2A470 /* Engines.swift in Sources */ = {isa = PBXBuildFile; fileRef = 896D973A0A42BD269B09E190 /* Engines.swift */; };
+		951C6D304A6EFBDEC5CB3E20 /* ChromeBridge.swift in Sources */ = {isa = PBXBuildFile; fileRef = 823B9377A9410769B8936E67 /* ChromeBridge.swift */; };
+		A0CDBCCCEE4D05CF8B3C406C /* Writing.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A28CF325F4F24032FB964BA /* Writing.swift */; };
+		ABB95CCAA1802D509B59F4C4 /* Settings.swift in Sources */ = {isa = PBXBuildFile; fileRef = 288F9F08DDA5884E99D58DF3 /* Settings.swift */; };
+		B30BA759D420304556247A60 /* RewordApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = EA1FDB70A5FEBA3133B4BC78 /* RewordApp.swift */; };
+		B5CE55A247A1D66C0CE52B76 /* AppIcon.icon in Resources */ = {isa = PBXBuildFile; fileRef = 9C0C650A9DC28EDF8F012771 /* AppIcon.icon */; };
+		CA96D7E5CD54E497DB320CF0 /* RewordKeyboard.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = 109775243EAB55CC53CAF2A2 /* RewordKeyboard.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		CBC3A2D7DE57840CAFE82BF6 /* Preview.swift in Sources */ = {isa = PBXBuildFile; fileRef = 459F054E495586415744EF16 /* Preview.swift */; };
+		CD68486902A62981F48177DF /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 0B0B932F6603D64A47296A07 /* Assets.xcassets */; };
+		DC02270820029A0F0D20D07A /* Selection.swift in Sources */ = {isa = PBXBuildFile; fileRef = FE7C2E78043C985075E97037 /* Selection.swift */; };
+		E579A221FBD6A041B7EEEDEE /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0EC4CEA8CBD1EC19CCED0A83 /* AppDelegate.swift */; };
+		E8A39693B49B172DE2DE9B74 /* ChromeExtension in Resources */ = {isa = PBXBuildFile; fileRef = C7FF7A4F0CE117BB257AC258 /* ChromeExtension */; };
+		E929364D1F464F5539E83F31 /* Engines.swift in Sources */ = {isa = PBXBuildFile; fileRef = 896D973A0A42BD269B09E190 /* Engines.swift */; };
+		EC5224AB6868B900CD0449E2 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 0B0B932F6603D64A47296A07 /* Assets.xcassets */; };
+		F65C78D25AD271E45F72D0F6 /* KeyboardViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = BBF413A33985A9DD29FD953D /* KeyboardViewController.swift */; };
+		FB8293FDDC20C55FC9F8B2FD /* Engines.swift in Sources */ = {isa = PBXBuildFile; fileRef = 896D973A0A42BD269B09E190 /* Engines.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		90A1BC0C34D21F1CBF24B16A /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 1709B5C91F7F7F8DB9AD9478 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 6D9517A5F057B0DA94DD8D9B;
+			remoteInfo = RewordKeyboard;
+		};
+		9EEDFD03FF02209D910BE6B0 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 1709B5C91F7F7F8DB9AD9478 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 8908F85DEFD8ED1106FD7923;
+			remoteInfo = Reword;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		1CF83DB01616C9A7A9F6034B /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				CA96D7E5CD54E497DB320CF0 /* RewordKeyboard.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		06CBB20E3D1A02EEC86884CD /* RewordTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RewordTests.swift; sourceTree = "<group>"; };
+		0B0B932F6603D64A47296A07 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		0EC4CEA8CBD1EC19CCED0A83 /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+		109775243EAB55CC53CAF2A2 /* RewordKeyboard.appex */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = "wrapper.app-extension"; path = RewordKeyboard.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		1A28CF325F4F24032FB964BA /* Writing.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Writing.swift; sourceTree = "<group>"; };
+		288F9F08DDA5884E99D58DF3 /* Settings.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Settings.swift; sourceTree = "<group>"; };
+		341AE2A6E448884578441641 /* Shortcuts.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Shortcuts.swift; sourceTree = "<group>"; };
+		3AE58FD22C09F5D82D7DEAEE /* RewordiOS.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = RewordiOS.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		459F054E495586415744EF16 /* Preview.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Preview.swift; sourceTree = "<group>"; };
+		587F91CE5D2214FE8052B2CC /* KeyboardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KeyboardView.swift; sourceTree = "<group>"; };
+		823B9377A9410769B8936E67 /* ChromeBridge.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ChromeBridge.swift; sourceTree = "<group>"; };
+		896D973A0A42BD269B09E190 /* Engines.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Engines.swift; sourceTree = "<group>"; };
+		9C0C650A9DC28EDF8F012771 /* AppIcon.icon */ = {isa = PBXFileReference; lastKnownFileType = wrapper.icon; path = AppIcon.icon; sourceTree = "<group>"; };
+		BBF413A33985A9DD29FD953D /* KeyboardViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KeyboardViewController.swift; sourceTree = "<group>"; };
+		C347B76CF48D9EF1961BFC35 /* RewordiOSApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RewordiOSApp.swift; sourceTree = "<group>"; };
+		C7FF7A4F0CE117BB257AC258 /* ChromeExtension */ = {isa = PBXFileReference; lastKnownFileType = folder; path = ChromeExtension; sourceTree = SOURCE_ROOT; };
+		CD1E3C826F53ACF5840601E6 /* RewordTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = RewordTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		D11677E1ADFFFA7D4374D7A3 /* Reword.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Reword.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		D4A64166F87FA19DA7FBD23E /* HotKey.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HotKey.swift; sourceTree = "<group>"; };
+		EA1FDB70A5FEBA3133B4BC78 /* RewordApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RewordApp.swift; sourceTree = "<group>"; };
+		FB39B56C53726B1A6724CDA7 /* Updater.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Updater.swift; sourceTree = "<group>"; };
+		FE7C2E78043C985075E97037 /* Selection.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Selection.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		10DDA43E3D71C81B60BC60A5 /* RewordiOS */ = {
+			isa = PBXGroup;
+			children = (
+				C347B76CF48D9EF1961BFC35 /* RewordiOSApp.swift */,
+			);
+			path = RewordiOS;
+			sourceTree = "<group>";
+		};
+		32611BC565449972EA9D5F38 /* Reword */ = {
+			isa = PBXGroup;
+			children = (
+				0EC4CEA8CBD1EC19CCED0A83 /* AppDelegate.swift */,
+				9C0C650A9DC28EDF8F012771 /* AppIcon.icon */,
+				0B0B932F6603D64A47296A07 /* Assets.xcassets */,
+				823B9377A9410769B8936E67 /* ChromeBridge.swift */,
+				896D973A0A42BD269B09E190 /* Engines.swift */,
+				D4A64166F87FA19DA7FBD23E /* HotKey.swift */,
+				459F054E495586415744EF16 /* Preview.swift */,
+				EA1FDB70A5FEBA3133B4BC78 /* RewordApp.swift */,
+				FE7C2E78043C985075E97037 /* Selection.swift */,
+				288F9F08DDA5884E99D58DF3 /* Settings.swift */,
+				341AE2A6E448884578441641 /* Shortcuts.swift */,
+				FB39B56C53726B1A6724CDA7 /* Updater.swift */,
+				1A28CF325F4F24032FB964BA /* Writing.swift */,
+			);
+			path = Reword;
+			sourceTree = "<group>";
+		};
+		5DC5D445BCE7B2A2423E43A8 = {
+			isa = PBXGroup;
+			children = (
+				C7FF7A4F0CE117BB257AC258 /* ChromeExtension */,
+				32611BC565449972EA9D5F38 /* Reword */,
+				10DDA43E3D71C81B60BC60A5 /* RewordiOS */,
+				A4E3EE3D63653EE425082382 /* RewordKeyboard */,
+				D8FBF2EB90106491A0CDA77B /* Tests */,
+				E2C20EBE586E470C424994FE /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		A4E3EE3D63653EE425082382 /* RewordKeyboard */ = {
+			isa = PBXGroup;
+			children = (
+				587F91CE5D2214FE8052B2CC /* KeyboardView.swift */,
+				BBF413A33985A9DD29FD953D /* KeyboardViewController.swift */,
+			);
+			path = RewordKeyboard;
+			sourceTree = "<group>";
+		};
+		D8FBF2EB90106491A0CDA77B /* Tests */ = {
+			isa = PBXGroup;
+			children = (
+				06CBB20E3D1A02EEC86884CD /* RewordTests.swift */,
+			);
+			path = Tests;
+			sourceTree = "<group>";
+		};
+		E2C20EBE586E470C424994FE /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				D11677E1ADFFFA7D4374D7A3 /* Reword.app */,
+				3AE58FD22C09F5D82D7DEAEE /* RewordiOS.app */,
+				109775243EAB55CC53CAF2A2 /* RewordKeyboard.appex */,
+				CD1E3C826F53ACF5840601E6 /* RewordTests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		3AAAF50CA8EB743E788115EF /* RewordiOS */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 691A1A484E97B3202C33B71D /* Build configuration list for PBXNativeTarget "RewordiOS" */;
+			buildPhases = (
+				584F44F5AF8AF90B82267E49 /* Sources */,
+				8411DF83DF2E18479C895F7B /* Resources */,
+				1CF83DB01616C9A7A9F6034B /* Embed Foundation Extensions */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				34321AEB0B7DCAEF16279522 /* PBXTargetDependency */,
+			);
+			name = RewordiOS;
+			packageProductDependencies = (
+			);
+			productName = RewordiOS;
+			productReference = 3AE58FD22C09F5D82D7DEAEE /* RewordiOS.app */;
+			productType = "com.apple.product-type.application";
+		};
+		6D9517A5F057B0DA94DD8D9B /* RewordKeyboard */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 743D676BD21BCF3C1A8CDA39 /* Build configuration list for PBXNativeTarget "RewordKeyboard" */;
+			buildPhases = (
+				FAEB1E61EF14BF1FF7647576 /* Sources */,
+				AEE78FDA86071953A5D7B588 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = RewordKeyboard;
+			packageProductDependencies = (
+			);
+			productName = RewordKeyboard;
+			productReference = 109775243EAB55CC53CAF2A2 /* RewordKeyboard.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+		8908F85DEFD8ED1106FD7923 /* Reword */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 91279D8208E45A0C03DBE350 /* Build configuration list for PBXNativeTarget "Reword" */;
+			buildPhases = (
+				DF5BB67648196E6F1F73F901 /* Sources */,
+				06E4146AC1916B31E7BFEC24 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = Reword;
+			packageProductDependencies = (
+			);
+			productName = Reword;
+			productReference = D11677E1ADFFFA7D4374D7A3 /* Reword.app */;
+			productType = "com.apple.product-type.application";
+		};
+		A33C8B87967E8205B5CD0D73 /* RewordTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 990CE777AEADEF00BCD95593 /* Build configuration list for PBXNativeTarget "RewordTests" */;
+			buildPhases = (
+				36DD907EE855E1273BF5D83E /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				E2F18BEB579E88A8C9A0A06F /* PBXTargetDependency */,
+			);
+			name = RewordTests;
+			packageProductDependencies = (
+			);
+			productName = RewordTests;
+			productReference = CD1E3C826F53ACF5840601E6 /* RewordTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		1709B5C91F7F7F8DB9AD9478 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1600;
+				TargetAttributes = {
+					3AAAF50CA8EB743E788115EF = {
+						DevelopmentTeam = A3XSATPZS9;
+						ProvisioningStyle = Manual;
+					};
+					6D9517A5F057B0DA94DD8D9B = {
+						DevelopmentTeam = A3XSATPZS9;
+						ProvisioningStyle = Manual;
+					};
+					8908F85DEFD8ED1106FD7923 = {
+						DevelopmentTeam = A3XSATPZS9;
+						ProvisioningStyle = Manual;
+					};
+					A33C8B87967E8205B5CD0D73 = {
+						DevelopmentTeam = A3XSATPZS9;
+						ProvisioningStyle = Manual;
+					};
+				};
+			};
+			buildConfigurationList = D7C324853216FB89BEA08F00 /* Build configuration list for PBXProject "Reword" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 5DC5D445BCE7B2A2423E43A8;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = E2C20EBE586E470C424994FE /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				8908F85DEFD8ED1106FD7923 /* Reword */,
+				A33C8B87967E8205B5CD0D73 /* RewordTests */,
+				3AAAF50CA8EB743E788115EF /* RewordiOS */,
+				6D9517A5F057B0DA94DD8D9B /* RewordKeyboard */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		06E4146AC1916B31E7BFEC24 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				25A75CD52C431ABBC222973A /* AppIcon.icon in Resources */,
+				EC5224AB6868B900CD0449E2 /* Assets.xcassets in Resources */,
+				E8A39693B49B172DE2DE9B74 /* ChromeExtension in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		8411DF83DF2E18479C895F7B /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				B5CE55A247A1D66C0CE52B76 /* AppIcon.icon in Resources */,
+				591B652D0EFCE0F4C311E96D /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		AEE78FDA86071953A5D7B588 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				CD68486902A62981F48177DF /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		36DD907EE855E1273BF5D83E /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				85F156F0C7CA1A1A2E851B65 /* RewordTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		584F44F5AF8AF90B82267E49 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				FB8293FDDC20C55FC9F8B2FD /* Engines.swift in Sources */,
+				718918047775BD6D0BD09695 /* RewordiOSApp.swift in Sources */,
+				A0CDBCCCEE4D05CF8B3C406C /* Writing.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		DF5BB67648196E6F1F73F901 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				E579A221FBD6A041B7EEEDEE /* AppDelegate.swift in Sources */,
+				951C6D304A6EFBDEC5CB3E20 /* ChromeBridge.swift in Sources */,
+				90D5C9C635B4A85A66C2A470 /* Engines.swift in Sources */,
+				495329A2D23925C8424D8B0D /* HotKey.swift in Sources */,
+				CBC3A2D7DE57840CAFE82BF6 /* Preview.swift in Sources */,
+				B30BA759D420304556247A60 /* RewordApp.swift in Sources */,
+				DC02270820029A0F0D20D07A /* Selection.swift in Sources */,
+				ABB95CCAA1802D509B59F4C4 /* Settings.swift in Sources */,
+				3912F8192B354BD3EE97352B /* Shortcuts.swift in Sources */,
+				09675C71EFBEE458875B4A47 /* Updater.swift in Sources */,
+				0BC43EFFCDA14C442865469F /* Writing.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		FAEB1E61EF14BF1FF7647576 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				E929364D1F464F5539E83F31 /* Engines.swift in Sources */,
+				7CFD86434E1F63231BCD6BE2 /* KeyboardView.swift in Sources */,
+				F65C78D25AD271E45F72D0F6 /* KeyboardViewController.swift in Sources */,
+				361204271C4EA43A4CC5E2B2 /* Writing.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		34321AEB0B7DCAEF16279522 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 6D9517A5F057B0DA94DD8D9B /* RewordKeyboard */;
+			targetProxy = 90A1BC0C34D21F1CBF24B16A /* PBXContainerItemProxy */;
+		};
+		E2F18BEB579E88A8C9A0A06F /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 8908F85DEFD8ED1106FD7923 /* Reword */;
+			targetProxy = 9EEDFD03FF02209D910BE6B0 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		2062657670314639E3362C86 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		47DCD5DB64EB6EABA2B63A46 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "Apple Development";
+				CODE_SIGN_STYLE = Manual;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = A3XSATPZS9;
+				ENABLE_HARDENED_RUNTIME = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = Reword/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = app.reword.mac;
+				SDKROOT = macosx;
+			};
+			name = Release;
+		};
+		512DFDFF2EF71421FCF05D4E /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "Apple Development";
+				CODE_SIGN_STYLE = Manual;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = A3XSATPZS9;
+				ENABLE_HARDENED_RUNTIME = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = Reword/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = app.reword.mac;
+				SDKROOT = macosx;
+			};
+			name = Debug;
+		};
+		5851E27287A734C00764CA89 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		77EF7CAF14F18DCC0DD05822 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_IDENTITY = "Apple Development";
+				CODE_SIGN_STYLE = Manual;
+				COMBINE_HIDPI_IMAGES = YES;
+				DEVELOPMENT_TEAM = A3XSATPZS9;
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@loader_path/../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = app.reword.mac.tests;
+				SDKROOT = macosx;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Reword.app/Contents/MacOS/Reword";
+			};
+			name = Debug;
+		};
+		7EF899BCB3AC8BCD3F0062CE /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_IDENTITY = "Apple Development";
+				CODE_SIGN_STYLE = Manual;
+				COMBINE_HIDPI_IMAGES = YES;
+				DEVELOPMENT_TEAM = A3XSATPZS9;
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@loader_path/../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = app.reword.mac.tests;
+				SDKROOT = macosx;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Reword.app/Contents/MacOS/Reword";
+			};
+			name = Release;
+		};
+		ACFBA46A1B0FD2E2278E1A12 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = RewordKeyboard/RewordKeyboard.entitlements;
+				CODE_SIGN_IDENTITY = "Apple Development";
+				CODE_SIGN_STYLE = Manual;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = A3XSATPZS9;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = RewordKeyboard/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = app.reword.ios.keyboard;
+				PRODUCT_NAME = RewordKeyboard;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		B14CD941FA667B0A1827BE1C /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = RewordiOS/RewordiOS.entitlements;
+				CODE_SIGN_IDENTITY = "Apple Development";
+				CODE_SIGN_STYLE = Manual;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = A3XSATPZS9;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = RewordiOS/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = app.reword.ios;
+				PRODUCT_NAME = Reword;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		E95D0AF7CB49B9083C2062F1 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = RewordiOS/RewordiOS.entitlements;
+				CODE_SIGN_IDENTITY = "Apple Development";
+				CODE_SIGN_STYLE = Manual;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = A3XSATPZS9;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = RewordiOS/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = app.reword.ios;
+				PRODUCT_NAME = Reword;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		F74F80BF4C114E5955A3D806 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = RewordKeyboard/RewordKeyboard.entitlements;
+				CODE_SIGN_IDENTITY = "Apple Development";
+				CODE_SIGN_STYLE = Manual;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = A3XSATPZS9;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = RewordKeyboard/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = app.reword.ios.keyboard;
+				PRODUCT_NAME = RewordKeyboard;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		691A1A484E97B3202C33B71D /* Build configuration list for PBXNativeTarget "RewordiOS" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				E95D0AF7CB49B9083C2062F1 /* Debug */,
+				B14CD941FA667B0A1827BE1C /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		743D676BD21BCF3C1A8CDA39 /* Build configuration list for PBXNativeTarget "RewordKeyboard" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				ACFBA46A1B0FD2E2278E1A12 /* Debug */,
+				F74F80BF4C114E5955A3D806 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		91279D8208E45A0C03DBE350 /* Build configuration list for PBXNativeTarget "Reword" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				512DFDFF2EF71421FCF05D4E /* Debug */,
+				47DCD5DB64EB6EABA2B63A46 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		990CE777AEADEF00BCD95593 /* Build configuration list for PBXNativeTarget "RewordTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				77EF7CAF14F18DCC0DD05822 /* Debug */,
+				7EF899BCB3AC8BCD3F0062CE /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		D7C324853216FB89BEA08F00 /* Build configuration list for PBXProject "Reword" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				2062657670314639E3362C86 /* Debug */,
+				5851E27287A734C00764CA89 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 1709B5C91F7F7F8DB9AD9478 /* Project object */;
+}
